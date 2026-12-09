@@ -1,4 +1,4 @@
-FROM gcr.io/oss-fuzz-base/base-builder@sha256:8b4a73d83374b298a0a771eeec9a1d44ceff3416a678b7d7946303389d022aca
+FROM gcr.io/oss-fuzz-base/base-builder@sha256:d9bf91061d4c1d572020257beac08ab3ec891031ef1b1ca66bc83ca06c34a82e
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
